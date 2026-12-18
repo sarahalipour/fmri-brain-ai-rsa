@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+nilearn
+sentence-transformers
+torch
+torchvision
+Pillow
+seaborn
+jupyter
